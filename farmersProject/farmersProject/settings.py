@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-&c=g%r&yrcdirm56%hn*r6nz2_cz&i*lz7pmukg=v%95p2usxp
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['debian.braid-skate.ts.net']
 
 
 # Application definition
@@ -121,3 +121,9 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+
+CSRF_TRUSTED_ORIGINS = [
+    'https://debian.braid-skate.ts.net',
+    'https://*.braid-skate.ts.net',   # optional wildcard
+]
